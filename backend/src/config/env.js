@@ -47,6 +47,9 @@ const env = Object.freeze({
     password: required("DB_PASSWORD"),
     name: required("DB_NAME"),
   }),
+  sessionSecret: required("SESSION_SECRET"),
+  sessionMaxAgeMs: number("SESSION_MAX_AGE_MS", 24 * 60 * 60 * 1000), // Default: 1 day
+  sessionPruneIntervalSeconds: number("SESSION_PRUNE_INTERVAL_SECONDS", 60 * 60), // Default: 1 hour
 });
 
 
